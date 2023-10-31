@@ -1,0 +1,21 @@
+New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts.
+
+1. Go to the @REPO_NAME@ on GitHub and click on `Fork` button to create your personal copy of the repository
+
+2. a. *Only for the first submission.* Navigate to the `model-output` folder (where all the forecasts are stored) and click on the `AddFile / Upload files` button in the upper-right corner and drag and drop your submission folder, named in the format team-model (this will actually create the folder)
+
+	b. *Subsequent submissions.* Navigate to your *team-model* submission folder under `model-output` and click on the `AddFile / Upload files` button in the upper-right corner; then drag and drop your forecast files.
+
+3. Give the commit a meaningful name, select "Commit directly to the main branch" option and click `Commit changes` to commit changes to your local fork.
+
+	*Since your changes are uploaded to the local fork, you need to open a Pull Request.*
+
+4. Move to your fork main folder and click on `Contribute / Open pull request` button
+
+5. Make sure that the `base repository` is the main repository and the `head repository` is your fork
+
+6. Enter as title of the PR your team name, model name and submission date, and then click on `Create pull request` button
+
+7. Wait for validation and merge
+
+*For subsequent submissions repeat from point 2.b*
