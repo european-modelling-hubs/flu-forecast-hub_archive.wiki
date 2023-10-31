@@ -6,10 +6,10 @@
 
 * [How to join the EU Forecasting Hub](How-to-join)
 * [Preparing to submit](Preparing-to-submit)
-  * [Metadata](Metadata.md)
+  * [Metadata](Metadata)
 * Forecasting
-  * [Targets and horizons](Targets-and-horizons.md)
-  * [Submission format](Submission-format.md)
+  * [Targets and horizons](Targets-and-horizons)
+  * [Submission format](Submission-format)
 * Submitting
-  * [Submitting using GitHub website](Submission-via-website.md)
-  * [Submitting using Github command line](Submission-via-command-line.md)
+  * [Submitting using GitHub website](Submission-via-website)
+  * [Submitting using Github command line](Submission-via-command-line)
