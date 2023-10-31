@@ -4,12 +4,12 @@
 
 </div>
 
-* [How to join the EU Forecasting Hub](How-to-join)
-* [Preparing to submit](Preparing-to-submit)
+* [How to Join the EU Flu Forecasting Hub](How-to-join)
+* [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
-  * [Targets and horizons](Targets-and-horizons)
-  * [Submission format](Submission-format)
+  * [Targets and Horizons](Targets-and-horizons)
+  * [Submission Format](Submission-format)
 * Submitting
-  * [Submitting using GitHub website](Submission-via-website)
-  * [Submitting using Github command line](Submission-via-command-line)
+  * [Submitting using GitHub Website](Submission-via-website)
+  * [Submitting using GitHub Command Line](Submission-via-command-line)
