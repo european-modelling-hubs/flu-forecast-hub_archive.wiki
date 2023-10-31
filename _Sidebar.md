@@ -5,7 +5,7 @@
 </div>
 
 * [How to join the EU Forecasting Hub](How-to-join)
-* [Preparing to submit](Preparing-to-submit.md)
+* [Preparing to submit](Preparing-to-submit)
   * [Metadata](Metadata.md)
 * Forecasting
   * [Targets and horizons](Targets-and-horizons.md)
