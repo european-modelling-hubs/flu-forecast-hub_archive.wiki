@@ -8,7 +8,7 @@ In this Wiki, you will find guidance on how to [prepare for the first submission
 
 This is an adapted version of materials provided by the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md) and [Germany and Poland COVID-19 Forecast Hub](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki), both under the MIT license.
 
-## Contents
+### Wiki Contents
 
 * [How to Join the EU Flu Forecasting Hub](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
