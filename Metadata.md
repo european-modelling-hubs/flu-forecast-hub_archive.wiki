@@ -28,7 +28,7 @@ Examples of a valid model_abbr string are `MechBayes` or `SuEIR`.
 
 ### model_contributors
 
-A list of all individuals involved in the forecasting effort and their affiliations. At least one contributor needs to have a valid email address. All email addresses provided will be added to an email distribution list for model contributors.
+A list of all individuals involved in the forecasting effort and their affiliations. All contributors need to provide name, affiliation, and email. All email addresses provided will be added to an email distribution list for model contributors.
 
 The syntax of this field should be
 
