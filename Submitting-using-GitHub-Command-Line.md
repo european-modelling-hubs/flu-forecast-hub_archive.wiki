@@ -2,14 +2,14 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 1. Install [GitHub cli](https://cli.github.com/)
 
-2.  [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the REPO_NAME repository using the  GitHub cli:
+2.  [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `flu-forecast-hub` repository using the  GitHub cli:
 	
-	*gh repo fork REPO_NAME --clone=true*
+	*gh repo fork flu-forecast-hub --clone=true*
  
 
-3. Set default repository to use when querying the GitHub API for local clone to REPO_NAME using:  
+3. Set default repository to use when querying the GitHub API for local clone to `flu-forecast-hub` using:  
 
-	*gh repo set-default REPO_NAME*
+	*gh repo set-default flu-forecast-hub*
 
 4. Be sure your local fork is up to date with the original repo
 	
