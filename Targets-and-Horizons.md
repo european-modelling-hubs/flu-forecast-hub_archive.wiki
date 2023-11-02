@@ -1,6 +1,6 @@
 There is no obligation to submit forecasts for all suggested countries or horizons, and it is up to you to decide which you are comfortable forecasting with your model.
 
-Please take care when submitting the forecasts to be clear which country and horizon you are using: use this page and the [formatting guide](Submission-format.md).
+Please take care when submitting the forecasts to be clear which country and horizon you are using: use this page and the [formatting guide](Submission-format).
 
 ## Targets
 We are currently focused on the forecast target of:
