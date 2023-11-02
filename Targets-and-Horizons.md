@@ -33,6 +33,6 @@ Forecasts should be submitted once per week at any time between @START_WEEKDAY@ 
 
 
 ## Location
-You can submit a forecast for a single country, or any combination of the target countries ([EU](https://en.wikipedia.org/wiki/Member_state_of_the_European_Union), [EFTA](https://en.wikipedia.org/wiki/European_Free_Trade_Association) and the UK). We use [ISO-2](../wiki/Forecast-format#location) codes to identify countries.
+You can submit a forecast for a single country, or any combination of the target countries ([EU](https://en.wikipedia.org/wiki/Member_state_of_the_European_Union), [EFTA](https://en.wikipedia.org/wiki/European_Free_Trade_Association) and the UK). We use [ISO-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) codes to identify countries.
 
 Currently we do not accept sub-national forecasts.
