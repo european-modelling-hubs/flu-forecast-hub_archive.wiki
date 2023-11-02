@@ -1,4 +1,4 @@
-Welcome to the @FORECASTING HUB NAME@ wiki!
+Welcome to the European Flu Forecast Hub wiki!
 
 For forecast visualisations and reports, go to <@FORECASTING HUB WEBSITE@>.
 
