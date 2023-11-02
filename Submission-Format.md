@@ -34,13 +34,13 @@ Values in the `target` column must be a character (string) equal to **"ILI incid
 ##### target\_end\_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
-This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](@LINK_TO_FORECASTDATE_TEMPLATE@) to convert between an ISO week and its end date.
+This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
 
 ##### horizon
-Values in the `horizon` column must be an integer indicating the week ahead (from 1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ground truth data point available. We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](@LINK_TO_DATETOEPIWEEK_TEMPLATE_FILE@) for csv files converting between dates and ISO weeks.
+Values in the `horizon` column must be an integer indicating the week ahead (from 1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ground truth data point available. We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) for csv files converting between dates and ISO weeks.
 
 ##### location
-Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](@LINK_TO_GEOCODE_TEMPLATE_FILE@) to convert between country names and ISO-2 code, or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
+Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 code, or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
 ##### output_type
 Values in the `output_type` column are one of
