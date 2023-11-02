@@ -26,7 +26,7 @@ The csv file must be contain only the following columns (in any order). No addit
 
 ### Notes on each variable
 ##### origin_date
-This should correspond with the date in the filename: see [above](#origin_date). The date must use the format `YYYY-MM-DD` and represents the origin date of the forecast (i.e., last day of submission window).
+This should correspond with the date in the filename: see [above](#File-name). The date must use the format `YYYY-MM-DD` and represents the origin date of the forecast (i.e., last day of submission window).
 
 ##### target
 Values in the `target` column must be a character (string) equal to **"ILI incidence"**
