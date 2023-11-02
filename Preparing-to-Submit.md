@@ -7,7 +7,7 @@ Broadly, the steps to submit are:
 1. [Fork](https://guides.github.com/activities/forking/) this repository (called `flu-forecast-hub`)
     - Use the `Fork` button at the top right
     - (optional) In case you want to keep your fork synchronized with the main repository, [configure a remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) and [sync](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) your fork
-2. [Create a new sub-directory](Creating-a-team-directory) for your team. Each team stores their forecasts in a separate folder within the `model-output` folder of this repository.
+2. Create a new sub-directory for your team. Each team stores their forecasts in a separate folder within the `model-output` folder of this repository.
 	Before submitting your first forecast, please create and name your own folder in the format:
     
     **`team-model`**
