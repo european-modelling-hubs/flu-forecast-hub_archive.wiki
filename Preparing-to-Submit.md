@@ -21,7 +21,7 @@ Broadly, the steps to submit are:
 
 3. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder `model-metadata` and named similarly to the `model-output` sub-directory:
 
-**`team-model.yml`**
+    **`team-model.yml`**
 
 4. Submit forecasts by [creating a pull request](https://guides.github.com/activities/forking/#making-a-pull-request)
 
