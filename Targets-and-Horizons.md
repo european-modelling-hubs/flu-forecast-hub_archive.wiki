@@ -14,7 +14,7 @@ We evaluate forecasts against ILI incidence collated by the [ECDC](https://ervis
 
 Because data can be subject to ongoing revisions, we assume that data for any given week is stable when downloaded 4 weeks later and ignore any further revisions from that moment. This means that all forecasts are only evaluated against data produced 4 weeks after the forecast target date (even if that data point is later revised).
 
-More information on the data sources, and on the ground truth files we make available to forecasters, is available in the [target-data](@LINK_TO_DATA_TRUTH_DIR@) directory.
+More information on the data sources, and on the ground truth files we make available to forecasters, is available in the [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) directory.
 
 Each modeling team is free to use additional data to inform their models and improve forecasting performance.
 
