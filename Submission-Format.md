@@ -21,7 +21,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | [`horizon`](#target_horizon) | integer | Week ahead from 1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ground truth data point available|
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
-| [`output_type_id`](#output_type_id) | string | When `output_type_id = quantile`, one of the 23 accepted quantiles. When `output_type_id = median` shall be an empty string|
+| [`output_type_id`](#output_type_id) | string | When `output_type_id = "quantile"`, one of the 23 accepted quantiles. When `output_type_id = "median"` shall be an empty string|
 | [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new ILI cases per $100,000$ in the target week and output type specified|
 
 ### Notes on each variable
