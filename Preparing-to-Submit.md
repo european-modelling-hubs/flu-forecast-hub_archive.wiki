@@ -19,7 +19,7 @@ Broadly, the steps to submit are:
 	
     Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. If submitting multiple models, please create a `team-model` folder for each one.
 
-3. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder [`model-metadata`](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/model-metadata) and named similarly to the `model-output` sub-directory:
+3. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder `model-metadata` and named similarly to the `model-output` sub-directory:
 `team-model.yml`
 4. Submit forecasts by [creating a pull request](https://guides.github.com/activities/forking/#making-a-pull-request)
 
