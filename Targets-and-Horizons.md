@@ -26,13 +26,13 @@ For ILI incidence forecasts, we focus on horizons between 1 and 4 weeks ahead. T
 All dates used in the forecast submission should use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday.
 
 Date conversion helpers include:
-* We provide a [csv template](@LINK_TO_CSV_TEMPLATE@) with the start and end dates for different weeks.
+* We provide a [csv template](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) with the start and end dates for different weeks.
 
 ## Frequency
 Forecasts should be submitted once per week at any time between @START_WEEKDAY@ and @END_WEEKDAY@ (@FINAL_TIME@ GMT).
 
 
 ## Location
-You can submit a forecast for a single country, or any combination of the target countries ([EU](https://en.wikipedia.org/wiki/Member_state_of_the_European_Union), [EFTA](https://en.wikipedia.org/wiki/European_Free_Trade_Association) and the UK). We use [ISO-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) codes to identify countries.
+You can submit a forecast for a single country, or any combination of the [target countries](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv). We use [ISO-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) codes to identify countries. 
 
 Currently we do not accept sub-national forecasts.
