@@ -28,8 +28,8 @@ Broadly, the steps to submit are:
 It is possible to submit the forecasts in two different ways, depending on personal preferences and technical expertise: the gitHub Web interface and the command line.
 The steps above are explained in more detail in the following pages, providing instructions for: 
 
-* [submitting via the website](Submitting using GitHub Website)
-* [submitting via the command line](Submitting using GitHub Command Line)
+* [submitting via the website](Submitting-using-GitHub-Website)
+* [submitting via the command line](Submitting-using-GitHub-Command-Line)
 
 If you are new to GitHub and pull request, here are some helpful beginner [guides to Github](https://makeapullrequest.com/).
 
