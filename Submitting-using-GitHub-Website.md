@@ -1,6 +1,6 @@
 New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts.
 
-1. Go to the @REPO_NAME@ on GitHub and click on `Fork` button to create your personal copy of the repository
+1. Go to the repository [`flu-forecast-hub`](https://github.com/european-modelling-hubs/flu-forecast-hub) on GitHub and click on `Fork` button to create your personal copy of the repository
 
 2. a. *Only for the first submission.* Navigate to the `model-output` folder (where all the forecasts are stored) and click on the `AddFile / Upload files` button in the upper-right corner and drag and drop your submission folder, named in the format team-model (this will actually create the folder)
 
