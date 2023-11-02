@@ -10,7 +10,7 @@ We only use **incident** forecasts: the count of new ILI cases per $100,000$ per
 
 ## Ground truth data
 
-We evaluate forecasts against ILI incidence collated by the [ECDC](@LINK_TO_DATA@).
+We evaluate forecasts against ILI incidence collated by the [ECDC](https://erviss.org/).
 
 Because data can be subject to ongoing revisions, we assume that data for any given week is stable when downloaded 4 weeks later and ignore any further revisions from that moment. This means that all forecasts are only evaluated against data produced 4 weeks after the forecast target date (even if that data point is later revised).
 
