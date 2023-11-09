@@ -29,7 +29,7 @@ Date conversion helpers include:
 * We provide a [csv template](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) with the start and end dates for different weeks.
 
 ## Frequency
-Forecasts should be submitted once per week at any time between @START_WEEKDAY@ and @END_WEEKDAY@ (@FINAL_TIME@ GMT).
+Forecasts should be submitted once per week at any time after new data has been uploaded (between Friday and Monday) and next Wednesday at 14:00 CET.
 
 
 ## Location
