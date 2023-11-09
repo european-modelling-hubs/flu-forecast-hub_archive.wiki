@@ -1,4 +1,4 @@
-Forecasts can be submitted once per week, at any time between @START_WEEKDAY@ and @END_WEEKDAY@ (@FINAL_TIME@ GMT).
+Forecasts can be submitted once per week. Ground truth data are uploaded to this repository between Friday and Monday. Submission window open right after the new data has been uploaded and closes on the next Wednesday at 14:00 CET. Forecast can be submitted once at any time during this window.
 
 We rely on GitHub to store and interact with forecasts. To submit a forecast, you will need a free GitHub account. 
 
