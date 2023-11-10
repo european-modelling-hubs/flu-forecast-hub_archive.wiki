@@ -6,25 +6,26 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*gh repo fork flu-forecast-hub --clone=true*
  
-
 3. Set default repository to use when querying the GitHub API for local clone to `flu-forecast-hub` using:  
 
 	*gh repo set-default flu-forecast-hub*
 
-4. Be sure your local fork is up to date with the original repo
+4. Be sure your local fork is up to date with the original repo, syncing it
 	
 	*git checkout main*
+
+        *gh repo sync <your\_github\_handle>/flu-forecast-hub -b main*
 	
 	*git pull*
-
 
 5. Switch to a new branch
 
 	*git checkout -b "submit_branch"*
 
-6. Navigate to the `model-output` folder (where all the forecasts are stored) and create and name your own folder in the format `team-model`. This step must be done **only** the first time!
+6. Navigate to the `model-output` folder (where all the forecasts are stored). 
+**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
 
-7. Copy your forecasts/changes to the newly created folder in your local cloned repository 
+7. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
 
 8. Commit your changes via the usual git commands
 	
