@@ -40,7 +40,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 10. Wait for validation and merge.
 
-***For subsequent submissions repeat from point 4.***
+**For subsequent submissions repeat from point 4.**
 
 Validation scripts are available [here](@LINK_TO_VALIDATIONSCRIPT@) to check your submission format before issuing the pull request. 
 
