@@ -6,7 +6,7 @@ New forecast data has to be submitted using pull requests from a forked version 
  
 	*gh auth login*
 
-	To do so you need firs to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled.
+	To do so you need first to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled.
 
 3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `flu-forecast-hub` repository using the  GitHub cli:
 	
