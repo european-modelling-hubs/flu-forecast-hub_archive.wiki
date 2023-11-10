@@ -14,8 +14,8 @@ Broadly, the steps to submit are:
     
 	Where:
     
-	* `team` is the team name
-	* `model` is the name of your model
+	* `team` is the team name (corresponding to the field team\_abbr of the metadata file, see below) 
+	* `model` is the name of your model (corresponding to the field model\_abbr of the metadata file, see below) 
 	
     Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. If submitting multiple models, please create a `team-model` folder for each one.
 
