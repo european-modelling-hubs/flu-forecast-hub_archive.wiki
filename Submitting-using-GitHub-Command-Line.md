@@ -2,15 +2,21 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 1. Install the [GitHub cli](https://cli.github.com/).
 
-2.  [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `flu-forecast-hub` repository using the  GitHub cli:
+2. Authenticate your user:
+ 
+	*gh auth login*
+
+	To do so you need firs to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled.
+
+3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `flu-forecast-hub` repository using the  GitHub cli:
 	
 	*gh repo fork european-modelling-hubs/flu-forecast-hub --clone=true*
  
-3. Set default repository to use when querying the GitHub API for local clone to `flu-forecast-hub` using:  
+4. Set default repository to use when querying the GitHub API for local clone to `flu-forecast-hub` using:  
 
 	*gh repo set-default flu-forecast-hub*
 
-4. Be sure your local fork is up to date with the original repo, syncing it:
+5. Be sure your local fork is up to date with the original repo, syncing it:
 	
 	*git checkout main*
 
@@ -18,29 +24,29 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*git pull*
 
-5. Switch to a new branch:
+6. Switch to a new branch:
 
 	*git checkout -b "submit_branch"*
 
-6. Navigate to the `model-output` folder (where all the forecasts are stored).
+7. Navigate to the `model-output` folder (where all the forecasts are stored).
 
 	**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
 
-7. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
+8. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
 
-8. Commit your changes via the standard git commands:
+9. Commit your changes via the standard git commands:
 	
 	*git add --all*
 	
 	*git commit -m "Commit comment"*
 
-9. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the REPO_NAME repository. Please use your team name, model name and submission date as the *title* of the pull request. 
+10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the REPO_NAME repository. Please use your team name, model name and submission date as the *title* of the pull request. 
 
 	*gh pr create --title '<Pull request title>' --body '<Pull request body>'"*
 
-10. Wait for validation and merge.
+11. Wait for validation and merge.
 
-**FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 4**.
+**FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 5**.
 
 Validation scripts are available [here](@LINK_TO_VALIDATIONSCRIPT@) to check your submission format before issuing the pull request. 
 
