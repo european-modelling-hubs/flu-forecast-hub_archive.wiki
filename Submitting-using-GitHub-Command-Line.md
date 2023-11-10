@@ -2,7 +2,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 1. Install the [GitHub cli](https://cli.github.com/).
 
-2. Authenticate your user:
+2. Authenticate your user using the GitHub cli:
  
 	*gh auth login*
 
