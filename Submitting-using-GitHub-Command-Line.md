@@ -1,6 +1,6 @@
 New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts.
 
-1. Install [GitHub cli](https://cli.github.com/)
+1. Install the [GitHub cli](https://cli.github.com/).
 
 2.  [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `flu-forecast-hub` repository using the  GitHub cli:
 	
@@ -10,7 +10,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 	*gh repo set-default flu-forecast-hub*
 
-4. Be sure your local fork is up to date with the original repo, syncing it
+4. Be sure your local fork is up to date with the original repo, syncing it:
 	
 	*git checkout main*
 
@@ -18,30 +18,29 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*git pull*
 
-5. Switch to a new branch
+5. Switch to a new branch:
 
 	*git checkout -b "submit_branch"*
 
 6. Navigate to the `model-output` folder (where all the forecasts are stored).
 
-**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
+	**ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
 
 7. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
 
-8. Commit your changes via the usual git commands
+8. Commit your changes via the standard git commands:
 	
 	*git add --all*
 	
 	*git commit -m "Commit comment"*
 
-9. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the REPO_NAME repository. Please use your team name, model name and submission date as the *title* of the PR. 
+9. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the REPO_NAME repository. Please use your team name, model name and submission date as the *title* of the pull request. 
 
 	*gh pr create --title '<Pull request title>' --body '<Pull request body>'"*
-  	
 
-10. Wait for validation and merge
+10. Wait for validation and merge.
 
-*For subsequent submissions repeat from point 4.*
+***For subsequent submissions repeat from point 4.***
 
 Validation scripts are available [here](@LINK_TO_VALIDATIONSCRIPT@) to check your submission format before issuing the pull request. 
 
