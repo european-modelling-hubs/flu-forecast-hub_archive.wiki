@@ -14,7 +14,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*git checkout main*
 
-        *gh repo sync <your\_github\_handle>/flu-forecast-hub -b main*
+	*gh repo sync <your_github_handle>/flu-forecast-hub -b main*
 	
 	*git pull*
 
@@ -22,7 +22,8 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 	*git checkout -b "submit_branch"*
 
-6. Navigate to the `model-output` folder (where all the forecasts are stored). 
+6. Navigate to the `model-output` folder (where all the forecasts are stored).
+
 **ONLY BEFORE THE FIRST SUBMISSION**: Create and name your own forecasts folder in the format `team-model` (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file). 
 
 7. Copy your forecasts/changes file to your forecasts folder (the `team-model` folder above). 
