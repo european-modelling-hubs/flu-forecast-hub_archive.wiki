@@ -4,7 +4,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 2.  [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `flu-forecast-hub` repository using the  GitHub cli:
 	
-	*gh repo fork flu-forecast-hub --clone=true*
+	*gh repo fork european-modelling-hubs/flu-forecast-hub --clone=true*
  
 3. Set default repository to use when querying the GitHub API for local clone to `flu-forecast-hub` using:  
 
