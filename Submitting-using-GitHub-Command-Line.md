@@ -24,9 +24,9 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*git pull*
 
-6. Switch to a new branch:
+6. Create a new branch for the submission and switch to it:
 
-	*git checkout -b "submit_branch"*
+	*git checkout -b 'submit_branch'*
 
 7. Navigate to the `model-output` folder (where all the forecasts are stored).
 
