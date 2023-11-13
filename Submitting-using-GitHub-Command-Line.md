@@ -46,7 +46,12 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 11. Wait for validation and merge.
 
-**FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 5**.
+12. After the pull request has been successfully merged, and before issuing a new submission, delete the submit branch:
+
+	*git branch -d 'submit_branch'*
+
+**FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 5**. 
+
 
 Validation scripts are available [here](@LINK_TO_VALIDATIONSCRIPT@) to check your submission format before issuing the pull request. 
 
