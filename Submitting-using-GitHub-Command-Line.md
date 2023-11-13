@@ -1,4 +1,4 @@
-New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts.
+New forecast data has to be submitted using pull requests from a forked version of this repository. This will trigger all the validation checks to ensure a successful acquisition of the forecasts. Using the command line requires some technical expertise and some knowledge of the git framework. If you are not confident you shall [submit using GitHub Website](Submitting-using-GitHub-Website).
 
 1. Install the [GitHub cli](https://cli.github.com/).
 
@@ -26,7 +26,9 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 6. Create a new branch for the submission and switch to it:
 
-	*git checkout -b 'submit_branch'*
+	*git checkout -b <submit_branch>*
+
+	(The name of the branch should be new, for example "submit_branch_YYYYMMDD").
 
 7. Navigate to the `model-output` folder (where all the forecasts are stored).
 
@@ -45,10 +47,6 @@ New forecast data has to be submitted using pull requests from a forked version 
 	*gh pr create*
 
 11. Wait for validation and merge.
-
-12. After the pull request has been successfully merged, and before issuing a new submission, delete the submit branch:
-
-	*git branch -d 'submit_branch'*
 
 **FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 5**. 
 
