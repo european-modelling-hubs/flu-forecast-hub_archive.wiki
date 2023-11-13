@@ -40,9 +40,9 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*git commit -m "Commit comment"*
 
-10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the REPO_NAME repository. Please use your team name, model name and submission date as the *title* of the pull request. 
+10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the REPO_NAME repository. Please use your team name, model name and submission date as the *title* of the pull request.
 
-	*gh pr create --title '<Pull request title>' --body '<Pull request body>'"*
+	*gh pr create*
 
 11. Wait for validation and merge.
 
