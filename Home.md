@@ -1,8 +1,8 @@
-Welcome to the European Flu Forecast Hub wiki!
+Welcome to the European Flu Forecasting Hub wiki!
 
 For forecast visualisations and reports, go to <@FORECASTING HUB WEBSITE@>.
 
-This Wiki contains technical details required for submitting forecasts to the European forecast hub.
+This Wiki contains technical details required for submitting forecasts to the European Flu Forecasting Hub.
 
 In this Wiki, you will find guidance on how to [prepare for the first submission](Preparing-to-submit), what [forecasts](Targets-and-horizons) we are collating, how to structure your forecasts in the right [format](Submission-format), and how to submit via the GitHub [website](Submitting-using-GitHub-Website) or [command line](Submitting-using-GitHub-Command-Line).
 
