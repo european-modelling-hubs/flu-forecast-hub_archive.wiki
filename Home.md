@@ -1,6 +1,6 @@
 Welcome to the European Flu Forecasting Hub wiki!
 
-For forecast visualisations and reports, go to <@FORECASTING HUB WEBSITE@>.
+For forecast visualisations and reports, go to the [Hub Website](https://respicast.ecdc.europa.eu/).
 
 This Wiki contains technical details required for submitting forecasts to the European Flu Forecasting Hub.
 
