@@ -14,6 +14,7 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
+  * [Truth Data Format](Truth-Data-Format)
   * [Targets and Horizons](Targets-and-horizons)
   * [Submission Format](Submission-format)
 * Submitting
