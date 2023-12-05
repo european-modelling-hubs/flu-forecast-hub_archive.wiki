@@ -8,6 +8,7 @@
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
+  * [Truth Data Format](Truth-Data-Format)
   * [Targets and Horizons](Targets-and-horizons)
   * [Submission Format](Submission-format)
 * Submitting
