@@ -5,9 +5,23 @@ We rely on GitHub to store and interact with forecasts. To submit a forecast, yo
 Broadly, the steps to submit are:
 
 1. [Fork](https://guides.github.com/activities/forking/) this repository (called `flu-forecast-hub`)
-    - Use the `Fork` button at the top right
-    - (optional) In case you want to keep your fork synchronized with the main repository, [configure a remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) and [sync](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) your fork
-2. Create a new sub-directory for your team. Each team stores their forecasts in a separate folder within the `model-output` folder of this repository.
+    - Use the `Fork` button at the top right of the main page of the repository
+    - (optional) In case you want to use the CLI and keep your fork synchronized with the main repository, [configure a remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) and [sync](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) your fork
+
+
+2. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder `model-metadata` and named:
+
+    **`team-model.yml`**
+
+    Where:
+    
+    * `team` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
+    * `model` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
+	
+    Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. If submitting multiple models, please create a `team-model` folder for each one.
+
+
+3. Create a new sub-directory for your team. Each team stores their forecasts in a separate folder within the `model-output` folder of this repository.
 	Before submitting your first forecast, please create and name your own folder in the format:
     
     **`team-model`**
@@ -19,9 +33,6 @@ Broadly, the steps to submit are:
 	
     Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. If submitting multiple models, please create a `team-model` folder for each one.
 
-3. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder `model-metadata` and named similarly to the `model-output` sub-directory:
-
-    **`team-model.yml`**
 
 4. Submit forecasts by [creating a pull request](https://guides.github.com/activities/forking/#making-a-pull-request)
 
