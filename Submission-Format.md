@@ -15,9 +15,9 @@ The CSV file must be contain only the following columns (in any order). No addit
 
 | column | column type | description |
 | -------- | -------- | ------- |
-| [`origin_date`](#origin_date) | date | Date as **YYYY-MM-DD**, last day of submission window |
+| [`origin_date`](#origin_date) | date | Date as **YYYY-MM-DD**, last day of submission window (Wednesday)|
 | [`target`](#target) | string | Fixed value: **"ILI incidence"**|
-| [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week |
+| [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
 | [`horizon`](#target_horizon) | integer | Week ahead from 1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
@@ -34,7 +34,7 @@ Values in the `target` column must be a character (string) equal to **"ILI incid
 ##### target\_end\_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
-This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
+This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template CSV](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
 
 ##### horizon
 Values in the `horizon` column must be an integer indicating the week ahead (from 1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ERVISS data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related.
