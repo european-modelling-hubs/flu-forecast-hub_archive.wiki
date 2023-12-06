@@ -1,1 +1,1 @@
-TODO
+Ground truth data about forecasting targets is contained in the (target-data folder)[https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data/ERVISS]
