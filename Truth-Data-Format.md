@@ -8,3 +8,11 @@ Each ground truth CSV file contains the following columns:
 | `truth_date` | date | Date in format **YYYY-MM-DD**: the last day of the truth week (Sunday)|
 | `year_week` | string | String indicating the year and week to which truth data relates |
 | `value ` | decimal | ILI incidence per $100,000$|
+
+Here are some example rows 
+   location,truth_date,year_week,value
+   AT,2023-11-26,2023-W47,2778.61155182025
+   AT,2023-11-19,2023-W46,2184.92925304376
+   AT,2023-11-12,2023-W45,2248.43487555352
+   AT,2023-11-05,2023-W44,2090.6240058173894
+   AT,2023-10-29,2023-W43,2094.04849375459
