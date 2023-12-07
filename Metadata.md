@@ -95,6 +95,6 @@ If the model is modified, this field can be used to provide:
 * date of modification
 * description of the change
 
-\hline
+***
 
 **Note**: When you will upload the model meta-data file, ECDC will collect the personal data that you provide (including your name and email). We will include your personal data in our Stakeholders Relationship Management system. Please find the privacy statement [here](LINK).
