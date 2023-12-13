@@ -97,4 +97,4 @@ If the model is modified, this field can be used to provide:
 
 ***
 
-**Note**: When you will upload the model meta-data file, ECDC will collect the personal data that you provide (including your name and email). We will include your personal data in our Stakeholders Relationship Management system. Please find the privacy statement [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/SRM%20Data%20Privacy%20Statement%20-%20Updated.pdf).
+**Note**: When you will upload the model meta-data file, ECDC will collect the personal data that you provide (your name and email) and include this data in an email distributor, as a mean of communication between ECDC and you. You can unsubscribe at any time, and ECDC will then delete your personal data.
