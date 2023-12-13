@@ -26,7 +26,8 @@ The CSV file must be contain only the following columns (in any order). No addit
 
 ### Notes on each variable
 ##### origin_date
-This should correspond with the date in the filename: see [above](#File-name). The date must use the format `YYYY-MM-DD` and represents the origin date of the forecast (i.e., last day of submission window).
+This should correspond with the date in the filename: see [above](#File-name). The date must use the format `YYYY-MM-DD` and represents the origin date of the forecast (i.e., last day of submission window). 
+**Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/forecasting_weeks.csv)
 
 ##### target
 Values in the `target` column must be a character (string) equal to **"ILI incidence"**
@@ -35,6 +36,8 @@ Values in the `target` column must be a character (string) equal to **"ILI incid
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
 This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template CSV](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
+
+**Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/forecasting_weeks.csv)
 
 ##### horizon
 Values in the `horizon` column must be an integer indicating the week ahead (from 1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ERVISS data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related.
