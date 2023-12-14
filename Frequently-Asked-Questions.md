@@ -4,7 +4,8 @@ Individuals worldwide are welcome to submit forecasts for any EU/EEA country. A 
 
 
 ## Data
-1. Is historical data available for the disease indicators, and where can it be found?
+1. **Is historical data available for the disease indicators, and where can it be found?**
+
 Historical data regarding forecasting targets can be found in the [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder of this repository.
 
 2. What other data is available and where can it be found? 
