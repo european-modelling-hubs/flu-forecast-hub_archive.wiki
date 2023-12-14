@@ -8,7 +8,7 @@ Individuals worldwide are welcome to submit forecasts for any EU/EEA country. A 
 
 Historical data regarding forecasting targets can be found in the [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder of this repository.
 
-2. What other data is available and where can it be found? 
+2. **What other data is available and where can it be found?**
 Any other data source you may have access to, including alternative surveillance data, weather/climate information, or contact data, can be used to enhance the accuracy of your forecasts. ECDC provides supplementary data on positivity rates, age-disaggregated incidences, and other relevant indicators at the following [GitHub repository](https://github.com/EU-ECDC/Respiratory_viruses_weekly_data). Nonetheless, it is important to emphasise that forecasts will be evaluated against data contained in [target-data](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder within this repository.
 
 3. What is considered the ground truth data, especially given that indicator data may be corrected retrospectively?
