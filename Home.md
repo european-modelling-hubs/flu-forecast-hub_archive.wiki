@@ -20,3 +20,4 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
+* [Frequently Asked Questions](https://github.com/european-modelling-hubs/flu-forecast-hub/wiki/Frequently-Asked-Questions)
