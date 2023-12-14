@@ -44,5 +44,5 @@ If you wish to access materials from previous meetings, please feel free to reac
 
 2. **How can I be kept in the loop about future activities of RespiCast?**
 
-To stay up to date with the latest news and meetings, please join the [European Modeling Google group] ([EU COVID-19 Forecast Hub](https://groups.google.com/g/euro-covid19-forecast-hub)). 
+To stay up to date with the latest news and meetings, please join the [European Modeling Google group](https://groups.google.com/g/euro-covid19-forecast-hub). 
 Will this community only share modelling knowhow or more? 
