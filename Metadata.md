@@ -97,4 +97,4 @@ If the model is modified, this field can be used to provide:
 
 ***
 
-**Note**: When you will upload the model meta-data file, ECDC will collect the personal data that you provide (your name and email) and include this data in an email distributor, as a mean of communication between ECDC and you. You can unsubscribe at any time, and ECDC will then delete your personal data.
+**Note**: When you upload the model meta-data file, ECDC will collect the personal data that you provide (your name and email) and include this data in an email distributor and a Discussion forum, as a mean of communication between ECDC and you. You can unsubscribe at any time, and ECDC will then delete your personal data.
