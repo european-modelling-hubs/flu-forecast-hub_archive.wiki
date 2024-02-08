@@ -11,6 +11,7 @@
   * [Truth Data Format](Truth-Data-Format)
   * [Targets and Horizons](Targets-and-horizons)
   * [Submission Format](Submission-format)
+  * [Forecast Evaluations](Forecast-Evaluations)
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
