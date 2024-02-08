@@ -16,3 +16,8 @@ Where $w_k$ is the weight of each prediction interval. Here we set $w_k = \alpha
 ### Absolute Error
 The Absolute Error is defined as the absolute difference between the predicted median and the reported surveillance data: 
 $AE = |A_t - m_t|$
+
+### Interpret the Forecast Evaluation 
+
+For both the WIS and the AE we compute the associated forecast skill. For the WIS, for example, this is defined as:
+$Skill_{WIS} = 1 - WIS_{model} / WIS{baseline}$
