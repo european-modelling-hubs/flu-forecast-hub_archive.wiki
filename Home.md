@@ -17,6 +17,7 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
   * [Truth Data Format](Truth-Data-Format)
   * [Targets and Horizons](Targets-and-horizons)
   * [Submission Format](Submission-format)
+  * [Forecast Evaluation](Forecast-Evaluation)
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
