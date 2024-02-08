@@ -1,0 +1,1 @@
+Forecasts are evaluated against surveillance reported data in order to assess their performance in different countries and at different time. 
