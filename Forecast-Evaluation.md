@@ -15,4 +15,4 @@ Where $w_k$ is the weight of each prediction interval. Here we set $w_k = \alpha
 
 ### Absolute Error
 The Absolute Error is defined as the absolute difference between the predicted median and the reported surveillance data: 
-$AE_t = |A_t - m_t|$
+$AE = |A_t - m_t|$
