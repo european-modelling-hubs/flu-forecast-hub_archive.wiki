@@ -1,3 +1,5 @@
+Below we explain the steps needed to submit you first forecast to this hub. Alternatively, please refer to this video tutorial:
+
 [![IMAGE ALT TEXT HERE](https://github.com/european-modelling-hubs/hub-tools/blob/main/submission_tutorial_img.png)](https://www.youtube.com/watch?v=Gpyc2fr9PYw)
 
 
