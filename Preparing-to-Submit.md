@@ -1,11 +1,6 @@
-
-## Video Tutorial
-Below we explain the steps needed to submit you first forecast to this hub. We also created this video tutorial describing the submission process:
-
-[![IMAGE ALT TEXT HERE](https://github.com/european-modelling-hubs/hub-tools/blob/main/submission_tutorial_img.png)](https://www.youtube.com/watch?v=Gpyc2fr9PYw)
+Below we explain the steps needed to submit you first forecast to this hub. At the bottom of this page you can find a video tutorial describing the submission process.
 
 
-## Submitting your first Forecast
 Forecasts can be submitted once per week. Ground truth data are uploaded to this repository between Friday and Monday. Submission window open right after the new data has been uploaded and closes on the next Wednesday at 23:59 CET. Forecast can be submitted once at any time during this window.
 
 We rely on GitHub to store and interact with forecasts. To submit a forecast, you will need a free GitHub account. 
@@ -53,3 +48,5 @@ The steps above are explained in more detail in the following pages, providing i
 
 If you are new to GitHub and pull request, here are some helpful beginner [guides to Github](https://makeapullrequest.com/).
 
+## Video Tutorial
+[![IMAGE ALT TEXT HERE](https://github.com/european-modelling-hubs/hub-tools/blob/main/submission_tutorial_img.png)](https://www.youtube.com/watch?v=Gpyc2fr9PYw)
