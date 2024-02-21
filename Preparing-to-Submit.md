@@ -1,4 +1,4 @@
-Below we explain the steps needed to submit you first forecast to this hub. At the [bottom of this page](#Video Tutorial) you can find a video tutorial describing the submission process.
+Below we explain the steps needed to submit you first forecast to this hub. At the bottom of this page you can find a video tutorial describing the submission process.
 
 
 Forecasts can be submitted once per week. Ground truth data are uploaded to this repository between Friday and Monday. Submission window open right after the new data has been uploaded and closes on the next Wednesday at 23:59 CET. Forecast can be submitted once at any time during this window.
