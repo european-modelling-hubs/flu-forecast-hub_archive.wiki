@@ -40,7 +40,7 @@ This is the date for the forecast `target` and will be the Sunday at the end of 
 **Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### horizon
-Values in the `horizon` column must be an integer indicating the week ahead (from -1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ERVISS data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related.
+Values in the `horizon` column must be an integer indicating the week ahead to which the forecast is referred. The horizon is computed with respect to the week of the last data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related. Beginning from forecasting round 11 of the 2023-2024 season, we've introduced the inclusion of horizons 0 and -1. These horizons are also calculated in relation to the week of the last available ground truth target data point. 
 
 We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
 
