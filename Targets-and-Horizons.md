@@ -12,7 +12,7 @@ We only use **incident** forecasts: the count of new ILI cases per $100,000$ per
 
 We evaluate forecasts against ILI incidence contained in the [`target-data`](https://github.com/european-modelling-hubs/flu-forecast-hub/tree/main/target-data) folder.
 
-Because data can be subject to ongoing revisions, we assume always the most updated version of the surveillance data. This means that all forecasts are always evaluated against the most updated version of the surveillance data
+Because data can be subject to ongoing revisions, we assume always the most updated version of the surveillance data. This means that all forecasts are always evaluated against the most updated version of the surveillance data.
 
 Each modeling team is free to use additional data to inform their models and improve forecasting performance.
 
