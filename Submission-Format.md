@@ -18,7 +18,7 @@ The CSV file must be contain only the following columns (in any order). No addit
 | [`origin_date`](#origin_date) | date | Date as **YYYY-MM-DD**, last day of submission window (Wednesday)|
 | [`target`](#target) | string | Fixed value: **"ILI incidence"**|
 | [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
-| [`horizon`](#target_horizon) | integer | Week ahead from 1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
+| [`horizon`](#target_horizon) | integer | Week ahead from -1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
 | [`output_type_id`](#output_type_id) | string | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "median"` shall be an empty string|
@@ -40,7 +40,7 @@ This is the date for the forecast `target` and will be the Sunday at the end of 
 **Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### horizon
-Values in the `horizon` column must be an integer indicating the week ahead (from 1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ERVISS data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related.
+Values in the `horizon` column must be an integer indicating the week ahead (from -1 to 4) to which the forecast is referred. The horizon is computed with respect to the week of the last ERVISS data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related.
 
 We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
 
