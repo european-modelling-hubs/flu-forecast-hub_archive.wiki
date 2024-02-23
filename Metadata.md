@@ -63,8 +63,12 @@ Upon initial submission this field should be one of “primary”, “proposed�
 
 A brief description of your forecasting methodology that is less than 200 characters.
 
+### data_inputs
 
-## Optional
+A description of the data sources used to inform the model and the truth data targeted by model forecasts. For example, sources might include epidemiological, demographic, and behavioural data.
+
+
+## Optional parameters
 
 ### license
 
@@ -77,10 +81,6 @@ Like an acknowledgement in a manuscript, you can acknowledge funding here.
 ### website_url
 
 A url to a website, report, GitHub repository, or publication that contains additional information about your model.
-
-### data_inputs
-
-A description of the data sources used to inform the model and the truth data targeted by model forecasts. For example, sources might include epidemiological, demographic, and behavioural data.
 
 ### citation
 
