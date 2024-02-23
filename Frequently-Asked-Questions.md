@@ -1,5 +1,6 @@
 ## Scope
-1. What countries are included as targets of forecasts?
+1. **What countries are included as targets of forecasts?**
+
 Individuals worldwide are welcome to submit forecasts for any EU/EEA country. A list of EU/EEA countries with related two-letter country abbreviations (ISO2 codes) is provided [here](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv). 
 
 
