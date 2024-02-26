@@ -19,7 +19,7 @@ The CSV file must be contain only the following columns (in any order). No addit
 | [`target`](#target) | string | Fixed value: **"ILI incidence"**|
 | [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
 | [`horizon`](#target_horizon) | integer | Week ahead from -1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
-| [`location`](#location) | string | An **ISO-2** country code |
+| [`location`](#location) | string | An **ISO-2** country code or **ISO 3166-2:GB** United Kingdom entry |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
 | [`output_type_id`](#output_type_id) | string | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "median"` shall be an empty string|
 | [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new ILI cases per $100,000$ in the target week and output type specified|
@@ -45,7 +45,7 @@ Values in the `horizon` column must be an integer indicating the week ahead to w
 We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
 
 #### location
-Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 code, or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
+Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for EU countries or an [ISO 3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) extended geocode for UK. We provide a [geocode file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 code, or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
 #### output_type
 Values in the `output_type` column are one of
