@@ -19,7 +19,7 @@ The CSV file must be contain only the following columns (in any order). No addit
 | [`target`](#target) | string | Fixed value: **"ILI incidence"**|
 | [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
 | [`horizon`](#target_horizon) | integer | Week ahead from -1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
-| [`location`](#location) | string | An **ISO-2** country code or **ISO 3166-2:GB** entry |
+| [`location`](#location) | string | An **ISO-2** or **ISO 3166-2:GB** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
 | [`output_type_id`](#output_type_id) | string | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "median"` shall be an empty string|
 | [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new ILI cases per $100,000$ in the target week and output type specified|
