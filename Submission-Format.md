@@ -45,7 +45,7 @@ Values in the `horizon` column must be an integer indicating the week ahead to w
 We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
 
 #### location
-Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for EU countries or an [ISO 3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) extended geocode for UK countries. We provide a [geocode file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 code, or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
+Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for EU countries or an [ISO 3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) extended geocode for UK countries. We provide a [geocode file](https://github.com/european-modelling-hubs/flu-forecast-hub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 codes, or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
 #### output_type
 Values in the `output_type` column are one of
