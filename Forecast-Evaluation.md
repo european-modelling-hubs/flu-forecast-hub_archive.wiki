@@ -19,9 +19,8 @@ $$AE = |A_t - m_t|$$
 
 ## How to Interpret Forecast Evaluation 
 
-For both the WIS and the AE we show the associated forecast skill. For the WIS, for example, this is defined as:
-$Skill_{WIS} = 1 - WIS_{model} / WIS_{baseline}$
-Where $WIS_{model}$ is the WIS of the model under consideration and $WIS_{baseline}$ is the WIS of a naive baseline model. An analogous quantity can be compute for the Absolute Error. It follows that positive (negative) values will indicates better (worse) performance with respect to the baseline (i.e., the forecast skill of the baseline model is $0$). In more details, a perfect model will have a skill of $1$, while this metric has no lower bound, thereby permitting the presence of indefinitely negative values.
+For both the WIS and the AE we compute the logarithm of the ratio between the metric of the baseline model and the selected model. For the WIS, for example, this is defined as: $log_2(WIS_{baseline} / WIS_{model})$
+Where $WIS_{model}$ is the WIS of the model under consideration and $WIS_{baseline}$ is the WIS of a naive baseline model. An analogous quantity can be compute for the Absolute Error. It follows that positive (negative) values will indicates better (worse) performance with respect to the baseline (i.e., th log ratio associated to the baseline model is $0$). It's noteworthy that due to the logarithmic transformation, this metric is symmetric around zero, ensuring equitable representation of both positive and negative performance.
 
 ### References
 - https://cran.r-project.org/web/packages/scoringutils/vignettes/metric-details.html
