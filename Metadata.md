@@ -15,7 +15,7 @@ The name of your team, must be at most 50 characters long.
 The name of your model, must be at most 50 characters long.
 
 ### team_abbr 
-The abbreviated name of the the team submitting the model. This is for uniquely identifying the team 
+The abbreviated name of the team submitting the model. This is for uniquely identifying the team 
 in our system, and should be equal to the first part of the name of your sub-directory in the 
 `model-output` folder (the part before the hyphen `-`).
 This should be a short name for the team that is less than 15 characters, and  can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. Examples of a valid model_abbr string are `UMass` or `UCLA`.
