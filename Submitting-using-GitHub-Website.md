@@ -6,7 +6,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 3. a. *Only for the first submission.* Navigate to the `model-output` folder (where all the forecasts are stored), click on the `AddFile / Upload files` button in the upper-right corner and drag and drop your submission folder (or chose it using the file browser); the folder must be named in the format team-model (where team and model correspond to the `team_abbr` and `model_abbr` fields of the metadata file).
 
-	b. *Subsequent submissions.* Navigate to your *team-model* submission folder under `model-output` and click on the `AddFile / Upload files` button in the upper-right corner; then drag and drop your forecast files (or chose it using the file browser).
+	b. *Subsequent submissions.* Navigate to your *team-model* submission folder under `model-output` and click on the `AddFile / Upload files` button in the upper-right corner; then drag and drop your forecast files (or choose it using the file browser).
 
 4. Give the commit a meaningful name, select "Commit directly to the main branch" option and click `Commit changes` to commit changes to your local fork.
 
