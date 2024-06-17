@@ -50,6 +50,3 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 **FOR SUBSEQUENT SUBMISSIONS REPEAT FROM POINT 5**. 
 
-
-Validation scripts are available [here](@LINK_TO_VALIDATIONSCRIPT@) to check your submission format before issuing the pull request. 
-
